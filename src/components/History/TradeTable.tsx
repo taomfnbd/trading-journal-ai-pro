@@ -63,7 +63,7 @@ export const TradeTable: React.FC = () => {
 
       <div className="overflow-x-auto">
         <table className="w-full text-left">
-          <thead className="bg-surfaceLight/50 text-gray-400 text-sm uppercase">
+          <thead className="bg-surface-light/50 text-gray-400 text-sm uppercase">
             <tr>
               <th className="p-4 font-medium">Date</th>
               <th className="p-4 font-medium text-center">Trades</th>

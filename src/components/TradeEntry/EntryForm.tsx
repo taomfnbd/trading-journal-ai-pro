@@ -80,7 +80,7 @@ export const EntryForm: React.FC = () => {
               type="date"
               value={date}
               onChange={(e) => setDate(e.target.value)}
-              className="w-full bg-surfaceLight border border-border rounded-lg p-2.5 text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
+              className="w-full bg-surface-light border border-border rounded-lg p-2.5 text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
               required
             />
           </div>
@@ -95,7 +95,7 @@ export const EntryForm: React.FC = () => {
               onChange={(e) => setTradesCount(e.target.value)}
               placeholder={`Max: ${risk.maxTrades}`}
               className={clsx(
-                "w-full bg-surfaceLight border rounded-lg p-2.5 text-white focus:ring-2 outline-none transition-all",
+                "w-full bg-surface-light border rounded-lg p-2.5 text-white focus:ring-2 outline-none transition-all",
                 isOverTrading ? "border-loss focus:ring-loss" : "border-border focus:ring-primary"
               )}
               required
@@ -120,7 +120,7 @@ export const EntryForm: React.FC = () => {
                 value={profit}
                 onChange={(e) => setProfit(e.target.value)}
                 placeholder="0.00"
-                className="w-full bg-surfaceLight border border-border rounded-lg p-2.5 pl-4 text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all font-mono-nums"
+                className="w-full bg-surface-light border border-border rounded-lg p-2.5 pl-4 text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all font-mono-nums"
                 required
               />
             </div>
@@ -140,7 +140,7 @@ export const EntryForm: React.FC = () => {
                     "p-2 rounded-lg text-xs font-bold border transition-all uppercase",
                     sentiment === s 
                       ? (s === 'bullish' ? "bg-profit/20 border-profit text-profit" : s === 'bearish' ? "bg-loss/20 border-loss text-loss" : "bg-gray-600/20 border-gray-400 text-gray-300")
-                      : "bg-surfaceLight border-border text-gray-500 hover:border-gray-600"
+                      : "bg-surface-light border-border text-gray-500 hover:border-gray-600"
                   )}
                 >
                   {s}
@@ -158,7 +158,7 @@ export const EntryForm: React.FC = () => {
               value={newsContext}
               onChange={(e) => setNewsContext(e.target.value)}
               placeholder="Ex: NFP, FOMC..."
-              className="w-full bg-surfaceLight border border-border rounded-lg p-2.5 text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all text-sm"
+              className="w-full bg-surface-light border border-border rounded-lg p-2.5 text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all text-sm"
             />
           </div>
 
@@ -170,7 +170,7 @@ export const EntryForm: React.FC = () => {
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder="Journal de session..."
-              className="w-full bg-surfaceLight border border-border rounded-lg p-2.5 text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none min-h-[80px] text-sm"
+              className="w-full bg-surface-light border border-border rounded-lg p-2.5 text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none min-h-[80px] text-sm"
             />
           </div>
         </div>

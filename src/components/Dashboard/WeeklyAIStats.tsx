@@ -51,11 +51,11 @@ export const WeeklyAIStats: React.FC = () => {
       </div>
 
       <div className="mt-4 grid grid-cols-2 gap-4 text-xs">
-        <div className="bg-surfaceLight p-3 rounded-lg border border-border">
+        <div className="bg-surface-light p-3 rounded-lg border border-border">
           <span className="text-gray-400 block mb-1">Meilleur Jour</span>
           <span className="text-profit font-bold text-sm">{stats.bestDay}</span>
         </div>
-        <div className="bg-surfaceLight p-3 rounded-lg border border-border">
+        <div className="bg-surface-light p-3 rounded-lg border border-border">
           <span className="text-gray-400 block mb-1">Pire Jour</span>
           <span className="text-loss font-bold text-sm">{stats.worstDay}</span>
         </div>

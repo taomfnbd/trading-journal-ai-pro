@@ -1,6 +1,7 @@
 import React from 'react';
 import { useTradingStore } from '../../store/tradingStore';
 import { getDaysInMonth, startOfMonth, format, isSameDay, parseISO } from 'date-fns';
+import { fr } from 'date-fns/locale';
 import { clsx } from 'clsx';
 
 export const PnLCalendar: React.FC = () => {
@@ -29,7 +30,7 @@ export const PnLCalendar: React.FC = () => {
 
   return (
     <div className="glass-panel p-6">
-      <h3 className="text-lg font-bold text-white mb-4">Calendrier PnL - {format(today, 'MMMM yyyy')}</h3>
+      <h3 className="text-lg font-bold text-white mb-4">Calendrier PnL - {format(today, 'MMMM yyyy', { locale: fr })}</h3>
       
       <div className="grid grid-cols-7 gap-2">
         {['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'].map(d => (

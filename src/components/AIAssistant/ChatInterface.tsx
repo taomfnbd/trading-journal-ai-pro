@@ -53,7 +53,7 @@ export const ChatInterface: React.FC = () => {
               value={apiKeyInput}
               onChange={(e) => setApiKeyInput(e.target.value)}
               placeholder="sk-ant-..."
-              className="w-full bg-surfaceLight/50 border border-white/10 rounded-lg pl-10 pr-4 py-2 text-white focus:ring-2 focus:ring-ai outline-none"
+              className="w-full bg-surface-light/50 border border-white/10 rounded-lg pl-10 pr-4 py-2 text-white focus:ring-2 focus:ring-ai outline-none"
               required
             />
           </div>
@@ -70,7 +70,7 @@ export const ChatInterface: React.FC = () => {
 
   return (
     <div className="glass-panel flex flex-col h-[600px]">
-      <div className="p-4 border-b border-white/5 flex justify-between items-center bg-surfaceLight/30">
+      <div className="p-4 border-b border-white/5 flex justify-between items-center bg-surface-light/30">
         <div className="flex items-center space-x-2">
           <div className="w-8 h-8 rounded-full bg-ai/10 flex items-center justify-center border border-ai/20">
             <Bot className="text-ai" size={18} />
@@ -104,7 +104,7 @@ export const ChatInterface: React.FC = () => {
               "p-3 rounded-lg max-w-[80%] whitespace-pre-wrap text-sm",
               msg.role === 'user' 
                 ? "bg-blue-600 text-white rounded-tr-none" 
-                : "bg-surfaceLight/80 text-gray-200 rounded-tl-none border border-white/5"
+                : "bg-surface-light/80 text-gray-200 rounded-tl-none border border-white/5"
             )}>
               {msg.content}
             </div>
@@ -121,7 +121,7 @@ export const ChatInterface: React.FC = () => {
              <div className="w-8 h-8 rounded-full bg-ai/20 flex items-center justify-center shrink-0">
                 <Bot size={16} className="text-ai" />
               </div>
-              <div className="bg-surfaceLight/80 p-3 rounded-lg rounded-tl-none border border-white/5 flex items-center">
+              <div className="bg-surface-light/80 p-3 rounded-lg rounded-tl-none border border-white/5 flex items-center">
                 <Loader size={16} className="animate-spin text-ai mr-2" />
                 <span className="text-gray-400 text-sm">Analyse en cours...</span>
               </div>
@@ -137,7 +137,7 @@ export const ChatInterface: React.FC = () => {
         <div ref={messagesEndRef} />
       </div>
 
-      <div className="p-4 border-t border-white/5 bg-surfaceLight/30">
+      <div className="p-4 border-t border-white/5 bg-surface-light/30">
         <div className="flex space-x-2 mb-4 overflow-x-auto pb-2 scrollbar-hide">
           <button 
             onClick={() => handleQuickAction("📊 Analyse ma performance globale et donne moi 3 points à améliorer.")}
@@ -165,7 +165,7 @@ export const ChatInterface: React.FC = () => {
             value={input}
             onChange={(e) => setInput(e.target.value)}
             placeholder="Posez une question à votre coach..."
-            className="flex-1 bg-surfaceLight/50 border border-white/10 rounded-lg px-4 py-2 text-white focus:ring-2 focus:ring-ai outline-none"
+            className="flex-1 bg-surface-light/50 border border-white/10 rounded-lg px-4 py-2 text-white focus:ring-2 focus:ring-ai outline-none"
             disabled={isLoading}
           />
           <button 

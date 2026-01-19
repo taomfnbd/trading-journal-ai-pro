@@ -87,8 +87,32 @@ export const Layout: React.FC<LayoutProps> = ({ children, currentView, onNavigat
         </div>
       </aside>
 
+      {/* Mobile Bottom Navigation */}
+      <nav className="fixed bottom-0 left-0 right-0 md:hidden bg-[#0f111a]/95 backdrop-blur-xl border-t border-white/5 z-50">
+        <div className="flex justify-around py-2">
+          {[
+            { icon: LayoutDashboard, label: 'Dashboard', view: 'dashboard' },
+            { icon: History, label: 'Historique', view: 'history' },
+            { icon: LineChart, label: 'Analyses', view: 'analysis' },
+            { icon: MessageSquare, label: 'IA', view: 'ai' },
+          ].map(({ icon: Icon, label, view }) => (
+            <button
+              key={view}
+              onClick={() => onNavigate(view)}
+              className={clsx(
+                "flex flex-col items-center py-2 px-4 rounded-lg transition-colors",
+                currentView === view ? "text-primary" : "text-gray-500"
+              )}
+            >
+              <Icon size={20} />
+              <span className="text-[10px] mt-1">{label}</span>
+            </button>
+          ))}
+        </div>
+      </nav>
+
       {/* Main Content */}
-      <main className="flex-1 md:ml-64 p-4 md:p-8 overflow-y-auto">
+      <main className="flex-1 md:ml-64 p-4 md:p-8 pb-24 md:pb-8 overflow-y-auto">
         <div className="max-w-7xl mx-auto space-y-8">
           {children}
         </div>

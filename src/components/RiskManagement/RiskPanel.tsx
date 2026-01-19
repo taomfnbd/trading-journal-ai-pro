@@ -39,7 +39,7 @@ export const RiskPanel: React.FC = () => {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 relative z-10">
         {/* Lot Size Card */}
-        <div className="glass-card p-5 bg-gradient-to-br from-white/5 to-transparent">
+        <div className="glass-card p-5 bg-surface-light/50 bg-gradient-to-br from-white/5 to-transparent">
           <div className="flex items-center space-x-3 mb-3 text-gray-400">
             <Briefcase size={18} />
             <span className="text-sm font-medium uppercase tracking-wide">Taille de Lot Totale</span>
@@ -55,7 +55,7 @@ export const RiskPanel: React.FC = () => {
         </div>
 
         {/* TP Split Card */}
-        <div className="glass-card p-5 bg-gradient-to-br from-white/5 to-transparent flex flex-col justify-center">
+        <div className="glass-card p-5 bg-surface-light/50 bg-gradient-to-br from-white/5 to-transparent flex flex-col justify-center">
           <div className="flex items-center space-x-3 mb-4 text-gray-400">
             <Target size={18} />
             <span className="text-sm font-medium uppercase tracking-wide">Répartition TP</span>
@@ -67,7 +67,7 @@ export const RiskPanel: React.FC = () => {
                 <span className="text-gray-400">TP1 (Sécurisation)</span>
                 <span className="text-emerald-400 font-bold">{risk.tp1}</span>
               </div>
-              <div className="h-1.5 w-full bg-surfaceLight rounded-full overflow-hidden">
+              <div className="h-1.5 w-full bg-surface-light rounded-full overflow-hidden">
                 <div className="h-full bg-emerald-500 rounded-full" style={{ width: '40%' }}></div>
               </div>
             </div>
@@ -77,7 +77,7 @@ export const RiskPanel: React.FC = () => {
                 <span className="text-gray-400">TP2 (Croissance)</span>
                 <span className="text-emerald-400 font-bold">{risk.tp2}</span>
               </div>
-              <div className="h-1.5 w-full bg-surfaceLight rounded-full overflow-hidden">
+              <div className="h-1.5 w-full bg-surface-light rounded-full overflow-hidden">
                 <div className="h-full bg-emerald-500/70 rounded-full" style={{ width: '30%' }}></div>
               </div>
             </div>
@@ -87,7 +87,7 @@ export const RiskPanel: React.FC = () => {
                 <span className="text-gray-400">TP3 (Runner)</span>
                 <span className="text-emerald-400 font-bold">{risk.tp3}</span>
               </div>
-              <div className="h-1.5 w-full bg-surfaceLight rounded-full overflow-hidden">
+              <div className="h-1.5 w-full bg-surface-light rounded-full overflow-hidden">
                 <div className="h-full bg-emerald-500/40 rounded-full" style={{ width: '30%' }}></div>
               </div>
             </div>

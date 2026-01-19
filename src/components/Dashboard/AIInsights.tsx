@@ -70,7 +70,7 @@ export const AIInsights: React.FC = () => {
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
         {/* Score Card */}
-        <div className="md:col-span-1 flex flex-col items-center justify-center bg-surfaceLight/50 rounded-xl p-6 border border-white/5">
+        <div className="md:col-span-1 flex flex-col items-center justify-center bg-surface-light/50 rounded-xl p-6 border border-white/5">
           <div className="relative w-32 h-32 flex items-center justify-center mb-4">
             <svg className="w-full h-full transform -rotate-90">
               <circle cx="64" cy="64" r="56" stroke="currentColor" strokeWidth="8" fill="transparent" className="text-gray-800" />
