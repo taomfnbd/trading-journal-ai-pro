@@ -18,7 +18,7 @@ export const TradeTable: React.FC = () => {
   };
 
   const handleExport = () => {
-    const headers = ['Date', 'Trades', 'Profit', 'Currency', 'Notes'];
+    const headers = ['Date', 'Trades', 'Profit', 'Currency', 'Sentiment', 'Contexte News', 'Notes'];
     const csvContent = [
       headers.join(','),
       ...sortedTrades.map(t => [
@@ -26,6 +26,8 @@ export const TradeTable: React.FC = () => {
         t.trades,
         t.profit,
         settings.currency,
+        t.sentiment || '',
+        `"${(t.newsContext || '').replace(/"/g, '""')}"`,
         `"${(t.notes || '').replace(/"/g, '""')}"`
       ].join(','))
     ].join('\n');

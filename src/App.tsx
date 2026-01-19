@@ -7,6 +7,7 @@ import { EntryForm } from './components/TradeEntry/EntryForm';
 import { TradeTable } from './components/History/TradeTable';
 import { ChatInterface } from './components/AIAssistant/ChatInterface';
 import { AIInsights } from './components/Dashboard/AIInsights';
+import { LiveInsights } from './components/Dashboard/LiveInsights';
 import { PnLCalendar } from './components/Dashboard/PnLCalendar';
 import { WeeklyAIStats } from './components/Dashboard/WeeklyAIStats';
 import { Construction } from 'lucide-react';
@@ -45,6 +46,7 @@ function App() {
               </div>
               <div className="space-y-8">
                 <AIInsights />
+                <LiveInsights />
                 <RiskPanel />
                 <EntryForm />
               </div>
